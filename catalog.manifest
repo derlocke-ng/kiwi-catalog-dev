@@ -1,0 +1,5 @@
+# catalog.manifest — how this catalog describes itself to `kiwi catalog list`
+NAME=kiwi-catalog-dev
+DESCRIPTION=Kiwi Network development catalog — the app template and test apps
+HOMEPAGE=https://github.com/derlocke-ng/kiwi-catalog-dev
+MAINTAINER=derlocke-ng
