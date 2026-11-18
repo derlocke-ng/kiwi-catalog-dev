@@ -30,7 +30,3 @@ installed apps stay until you uninstall them.
 | [kiwi-template](https://github.com/derlocke-ng/kiwi-template) | starting point for a Kiwi desktop app, with the shared kit and an example app |
 
 One line per app in `apps.list`.
-
-## License
-
-The list itself is CC0-1.0: do with it what you like.
