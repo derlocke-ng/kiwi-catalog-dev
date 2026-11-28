@@ -28,5 +28,6 @@ installed apps stay until you uninstall them.
 | App | What it is |
 |---|---|
 | [kiwi-template](https://github.com/derlocke-ng/kiwi-template) | starting point for a Kiwi desktop app, with the shared kit and an example app |
+| [kiwi-agent](https://github.com/derlocke-ng/kiwi-agent) | Kiwi Agent: a person's computer in its Kiwi network (its VPN, disk, updates; join, bind, leave) |
 
 One line per app in `apps.list`.
