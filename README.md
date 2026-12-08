@@ -28,5 +28,6 @@ installed apps stay until you uninstall them.
 | App | What it is |
 |---|---|
 | [kiwi-template](https://github.com/derlocke-ng/kiwi-template) | starting point for a Kiwi desktop app, with the shared kit and an example app |
+| [kiwi-hotspot](https://github.com/derlocke-ng/kiwi-hotspot) | Wi-Fi hotspot whose devices go through one kiwi-proxy exit; experimental, not tested with a real Wi-Fi card |
 
 One line per app in `apps.list`.
